@@ -3,14 +3,26 @@
 **Fafadji Ambroise YELOUH**, étudiant en Licence 3 Physique fondamentale et applications à l'Université Bourgogne Europe (Dijon).
 Je recherche une **alternance (contrat d'apprentissage) à partir de septembre 2027** en mécanique des fluides, énergie ou environnement.
 
-📄 **[Télécharger mon portfolio détaillé (PDF)](./Portfolio_Fafadji_Ambroise_YELOUH.pdf)** · ✉️ ambroiseyelouh570@gmail.com
+✉️ ambroiseyelouh570@gmail.com
+
+## 📄 Mon portfolio de projets
+
+<a href="./Portfolio_Fafadji_Ambroise_YELOUH.pdf"><img src="figures/portfolio_couverture.png" width="300" align="right" alt="Couverture du portfolio"></a>
+
+**[➡️ Ouvrir le portfolio complet (PDF, 10 pages)](./Portfolio_Fafadji_Ambroise_YELOUH.pdf)**
+
+En 10 pages : ma démarche de travail, les trois projets détaillés (équations, méthode, validation, figures) et ce que ces compétences apportent en entreprise.
+
+<br clear="right">
+
+---
 
 Ce dépôt rassemble trois projets de simulation réalisés en licence, de l'équation physique jusqu'au résultat validé. Chaque script compare ses résultats à une solution de référence.
 
 | Projet | Physique | Méthode numérique | Code | Résultat de validation |
 | --- | --- | --- | --- | --- |
 | 1. Puits quantique | Équation de Schrödinger stationnaire | Différences finies, problème aux valeurs propres | [MATLAB](./puits_quantique_convergence.m) | Erreur relative 5×10⁻⁶ sur E₁, ordre 2,00 mesuré |
-| 2. Écoulement en conduite | Poiseuille, pertes de charge, Colebrook-White | Différences finies radiales, Newton-Raphson | [MATLAB](./ecoulement_conduite_poiseuille.m) · [Python](./ecoulement_conduite.py) | Profil exact à 7×10⁻¹⁶ près, Colebrook résolu en 3 itérations |
+| 2. Écoulement en conduite | Poiseuille, pertes de charge, Colebrook-White | Différences finies radiales, Newton-Raphson | [MATLAB](./ecoulement_conduite_poiseuille.m) · [Python](./ecoulement_conduite.py) | Profil exact à 7×10⁻¹⁶ près, Colebrook résolu en 4 itérations (départ compris) |
 | 3. Thermique | Équation de la chaleur 2D, échangeurs | Euler explicite, Crank-Nicolson, méthode NUT | [Python](./diffusion_thermique_2D.py) · [Python](./echangeurs_NUT.py) | Seuil de stabilité r = 1/4 retrouvé, Crank-Nicolson stable à r = 2 |
 
 ---
