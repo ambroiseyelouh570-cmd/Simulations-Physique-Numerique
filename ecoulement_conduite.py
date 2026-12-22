@@ -2,7 +2,7 @@
 ============================================================
  PROJET 2 (version Python) : Poiseuille et Colebrook-White
  ----------------------------------------------------------
- Auteur : Fafadji Ambroise YELOUH  |  Décembre 2026
+ Auteur : Fafadji Ambroise YELOUH  |  Février 2025, revu décembre 2026
  Même calcul que ecoulement_conduite_poiseuille.m (MATLAB),
  réécrit en Python pour comparer les deux langages.
 ============================================================

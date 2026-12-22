@@ -1,7 +1,7 @@
 %% ============================================================
 %  PROJET 1 : Résolution spectrale d'un puits de potentiel infini
 %  -----------------------------------------------------------
-%  Auteur : Fafadji Ambroise YELOUH  |  Septembre – décembre 2025, revu décembre 2026
+%  Auteur : Fafadji Ambroise YELOUH  |  Novembre 2026
 %  Outil  : MATLAB (compatible GNU Octave)
 %  -----------------------------------------------------------
 %  Équation de Schrödinger stationnaire, unités réduites (hbar = m = L = 1) :

@@ -1,7 +1,7 @@
 %% ============================================================
 %  PROJET 2 : Écoulements visqueux en conduite et pertes de charge
 %  -----------------------------------------------------------
-%  Auteur : Fafadji Ambroise YELOUH  |  Janvier – mars 2025, revu décembre 2026
+%  Auteur : Fafadji Ambroise YELOUH  |  Février 2025, revu décembre 2026
 %  Outil  : MATLAB (compatible GNU Octave)
 %  -----------------------------------------------------------
 %  Contenu :
