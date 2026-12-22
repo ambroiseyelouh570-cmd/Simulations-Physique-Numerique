@@ -2,7 +2,7 @@
 ============================================================
  PROJET 3b : Dimensionnement d'échangeurs par la méthode NUT
  ----------------------------------------------------------
- Auteur : Fafadji Ambroise YELOUH  |  Novembre 2025, revu décembre 2026
+ Auteur : Fafadji Ambroise YELOUH  |  Février 2024, revu décembre 2026
  Outil  : Python (NumPy, Matplotlib)
  ----------------------------------------------------------
    NUT = UA / C_min    (nombre d'unités de transfert)

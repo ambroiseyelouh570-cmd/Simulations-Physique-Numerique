@@ -2,7 +2,7 @@
 ============================================================
  PROJET 3a : Équation de la chaleur 2D par différences finies
  ----------------------------------------------------------
- Auteur : Fafadji Ambroise YELOUH  |  Novembre 2025, revu décembre 2026
+ Auteur : Fafadji Ambroise YELOUH  |  Février 2024, revu décembre 2026
  Outil  : Python (NumPy, SciPy, Matplotlib)
  ----------------------------------------------------------
    dT/dt = alpha (d2T/dx2 + d2T/dy2) sur une plaque carrée,
